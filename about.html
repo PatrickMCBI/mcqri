@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MCQ</title>
+    <link rel="stylesheet" href="css/main.css"/>
+    <link rel="stylesheet" href="css/about.css"/>
+    <link rel="stylesheet" href="css/font.css" />
+    <link rel="shortcut icon" type="image/jpg" href="images/favicon-16x16.png" />
+</head>
+<body>
+    <header>
+        <div class="header-container">
+            <div class="header-logo">
+                <img src="images/company-logo.png" class="header-logo-img" alt="">
+                <div class="company-logo-text-container">
+                    <span class="company-logo-text">
+                        <span class="mcq-text">MCQ</span> 
+                        <span class="company-logo-text-2">Industrial Refrigeration Inc.</span>
+                    </span>
+                    <div class="company-services-container">
+                       <div class="company-list-of-services">
+                            <small>Design</small>
+                            <small>Installation</small>
+                            <small>Service</small>
+                            <small>Fabrication</small>
+                            <small>After Sales</small>
+                       </div>
+                    </div>
+                </div>
+            </div>
+            <ul class="social-media-container">
+                <li class="social-media-item fb-icon">
+                    <a href="https://www.facebook.com/profile.php?id=100082829184741" target="_blank">
+                        <i class="social-media-icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 512" height="18px"><path d="M279.14 288l14.22-92.66h-88.91v-60.13c0-25.35 12.42-50.06 52.24-50.06h40.42V6.26S260.43 0 225.36 0c-73.22 0-121.08 44.38-121.08 124.72v70.62H22.89V288h81.39v224h100.17V288z"/></svg>
+                        </i>
+                    </a>
+                </li>
+                <!-- <li class="social-media-item twitter-icon">
+                    <a href="#">
+                        <i class="social-media-icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" height="18px"><path d="M459.37 151.716c.325 4.548.325 9.097.325 13.645 0 138.72-105.583 298.558-298.558 298.558-59.452 0-114.68-17.219-161.137-47.106 8.447.974 16.568 1.299 25.34 1.299 49.055 0 94.213-16.568 130.274-44.832-46.132-.975-84.792-31.188-98.112-72.772 6.498.974 12.995 1.624 19.818 1.624 9.421 0 18.843-1.3 27.614-3.573-48.081-9.747-84.143-51.98-84.143-102.985v-1.299c13.969 7.797 30.214 12.67 47.431 13.319-28.264-18.843-46.781-51.005-46.781-87.391 0-19.492 5.197-37.36 14.294-52.954 51.655 63.675 129.3 105.258 216.365 109.807-1.624-7.797-2.599-15.918-2.599-24.04 0-57.828 46.782-104.934 104.934-104.934 30.213 0 57.502 12.67 76.67 33.137 23.715-4.548 46.456-13.32 66.599-25.34-7.798 24.366-24.366 44.833-46.132 57.827 21.117-2.273 41.584-8.122 60.426-16.243-14.292 20.791-32.161 39.308-52.628 54.253z"/></svg>
+                        </i>
+                    </a>
+                </li> -->
+                <li class="social-media-item linkedin-icon">
+                    <a href="https://www.linkedin.com/company/mcq-industrial-refrigeration-inc/" target="_blank">
+                        <i class="social-media-icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512" height="18px"><path d="M100.28 448H7.4V148.9h92.88zM53.79 108.1C24.09 108.1 0 83.5 0 53.8a53.79 53.79 0 0 1 107.58 0c0 29.7-24.1 54.3-53.79 54.3zM447.9 448h-92.68V302.4c0-34.7-.7-79.2-48.29-79.2-48.29 0-55.69 37.7-55.69 76.7V448h-92.78V148.9h89.08v40.8h1.3c12.4-23.5 42.69-48.3 87.88-48.3 94 0 111.28 61.9 111.28 142.3V448z"/></svg>
+                        </i>
+                    </a>
+                </li>
+            </ul>
+        </div>
+        <div class="header-menu-container">
+            <div class="wrapper">
+                <input class="side-menu" type="checkbox" id="side-menu"/>
+                <label class="hamb" for="side-menu"><span class="hamb-line"></span></label>
+                <ul class="header-menu">
+                    <li class="header-menu-item">
+                        <a href="index.html">Home</a>
+                    </li>
+                    <li class="header-menu-item">
+                        <a href="about.html" class="active">About</a>
+                    </li>
+                    <li class="header-menu-item">
+                        <a href="products.html" class="menu-has-dropdown jsHasDropdownMenu">
+                            <span>Products</span>
+                            <!-- <i class="header-menu-icon">
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512" height="16px"><path fill="#FFF" d="M224 416c-8.188 0-16.38-3.125-22.62-9.375l-192-192c-12.5-12.5-12.5-32.75 0-45.25s32.75-12.5 45.25 0L224 338.8l169.4-169.4c12.5-12.5 32.75-12.5 45.25 0s12.5 32.75 0 45.25l-192 192C240.4 412.9 232.2 416 224 416z"/></svg>
+                            </i> -->
+                        </a>
+                    </li>
+                    <li class="header-menu-item">
+                        <a href="javascript:void(0)" class="menu-has-dropdown jsHasDropdownMenu">
+                            <span>Services</span>
+                            <i class="header-menu-icon">
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512" height="16px"><path fill="#FFF" d="M224 416c-8.188 0-16.38-3.125-22.62-9.375l-192-192c-12.5-12.5-12.5-32.75 0-45.25s32.75-12.5 45.25 0L224 338.8l169.4-169.4c12.5-12.5 32.75-12.5 45.25 0s12.5 32.75 0 45.25l-192 192C240.4 412.9 232.2 416 224 416z"/></svg>
+                            </i>
+                        </a>
+                        <ul class="header-submenu hide-menu services-submenu">
+                            <li class="header-submenu-item">
+                                <a href="#">Refrigeration Equipment Supply & Installation</a>
+                            </li>
+                            <li class="header-submenu-item">
+                                <a href="#">Refrigeration Spare Parts Supply & Delivery</a>
+                            </li>
+                            <li class="header-submenu-item">
+                                <a href="#">Refrigeration System Energy Audit and Recommendation</a>
+                            </li>
+                            <li class="header-submenu-overviewItem">
+                                <a href="services.html">
+                                    <span>Overview</span>
+                                    <i>
+                                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512" height="14px"><path d="M438.6 278.6l-160 160C272.4 444.9 264.2 448 256 448s-16.38-3.125-22.62-9.375c-12.5-12.5-12.5-32.75 0-45.25L338.8 288H32C14.33 288 .0016 273.7 .0016 256S14.33 224 32 224h306.8l-105.4-105.4c-12.5-12.5-12.5-32.75 0-45.25s32.75-12.5 45.25 0l160 160C451.1 245.9 451.1 266.1 438.6 278.6z"/></svg>
+                                    </i>
+                                </a>
+                            </li>
+                        </ul>
+                    </li>
+                    <li class="header-menu-item">
+                        <a href="contact.html">Contact Us</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </header>
+    <div class="main-content">
+        <a href="images/about/companyprofile.pdf" target="_blank" download class="download-btn jsDownloadBtn">
+            <i>
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" height="18px"><path d="M480 352h-133.5l-45.25 45.25C289.2 409.3 273.1 416 256 416s-33.16-6.656-45.25-18.75L165.5 352H32c-17.67 0-32 14.33-32 32v96c0 17.67 14.33 32 32 32h448c17.67 0 32-14.33 32-32v-96C512 366.3 497.7 352 480 352zM432 456c-13.2 0-24-10.8-24-24c0-13.2 10.8-24 24-24s24 10.8 24 24C456 445.2 445.2 456 432 456zM233.4 374.6C239.6 380.9 247.8 384 256 384s16.38-3.125 22.62-9.375l128-128c12.49-12.5 12.49-32.75 0-45.25c-12.5-12.5-32.76-12.5-45.25 0L288 274.8V32c0-17.67-14.33-32-32-32C238.3 0 224 14.33 224 32v242.8L150.6 201.4c-12.49-12.5-32.75-12.5-45.25 0c-12.49 12.5-12.49 32.75 0 45.25L233.4 374.6z"/></svg>
+            </i>
+            <span>Company Profile</span>
+        </a>
+        <div class="about-container">
+           <h1>About Us</h1>
+
+           <div class="who-we-are-container" id="who-we-are">
+               
+                <div class="who-we-are-images">
+                    <div class="slide">
+                        <img src="images/about/about-us-3.jpg" alt="">
+                    </div>
+                    <div class="slide">
+                        <img src="images/about/about-us-4.jpg" alt="">
+                    </div>  
+
+                    <!--Control buttons-->
+                    <button class="slider-btn slider-btn-next">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 512" height="20px"><path d="M96 480c-8.188 0-16.38-3.125-22.62-9.375c-12.5-12.5-12.5-32.75 0-45.25L242.8 256L73.38 86.63c-12.5-12.5-12.5-32.75 0-45.25s32.75-12.5 45.25 0l192 192c12.5 12.5 12.5 32.75 0 45.25l-192 192C112.4 476.9 104.2 480 96 480z"/></svg>
+                    </button>
+                    <button class="slider-btn slider-btn-prev">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 512" height="20px"><path d="M224 480c-8.188 0-16.38-3.125-22.62-9.375l-192-192c-12.5-12.5-12.5-32.75 0-45.25l192-192c12.5-12.5 32.75-12.5 45.25 0s12.5 32.75 0 45.25L77.25 256l169.4 169.4c12.5 12.5 12.5 32.75 0 45.25C240.4 476.9 232.2 480 224 480z"/></svg>
+                    </button>
+
+                </div>
+                <div class="who-we-are-text">
+                    <p class="title">Who <strong>we are</strong></p>
+                    <p>
+MCQ Industrial Refrigeration Inc. is an electro-mechanical engineering
+and contracting company founded on July 19, 2021 under the current
+challenging times worldwide.
+<br> <br>
+MCQ is driven in introducing to the industry a new alternative team that is
+transformed, strengthened and committed to every customer's aspiration
+of quality refrigeration products and services.
+<br> <br>
+MCQ is focused in providing energy efficient industrial and commercial
+refrigeration projects to food and beverages manufacturing and storage
+facilities.
+<br> <br>
+MCQ is focused in providing energy efficient industrial and commercial
+refrigeration projects to food and beverages manufacturing and storage
+facilities.
+                    </p>
+                </div>
+           </div>
+
+           <div class="mission-vision-container">
+            <div class="mission-container" id="our-mission">
+                <p class="mission-vision-title">Our <strong>Mission</strong></p>
+                <p class="mission-vision-content">
+                    We Must Create Quality Industrial Refrigeration In-line with the
+best and safe practices in design, installation, commissioning and
+after sales service to support the industry in its goal of energy effi
+cient, cost-effective and sustainable refrigerated facilities.
+                </p>
+            </div>
+            <div class="vision-container" id="our-vission">
+                <p class="mission-vision-title">Our <strong>Vision</strong></p>
+                <p class="mission-vision-content">
+                    We shall continue to be one of the most trusted and recognized
+industrial refrigeration contracting company in the Philippines
+by providing end-to-end solutions and services to clients and
+championing benchmarks in energy-effi cient designed systems.
+                </p>
+            </div>
+           </div>
+
+           <div class="our-structure-container" id="our-structure">
+                <div class="our-structure-text">
+                    <p class="title">Our <strong>Structure</strong></p>
+                </div>
+                <div class="general-structure-img-container">
+                    <img src="images/about/general-structure.png" alt="" class="general-structure-img">
+                </div>
+           </div>
+
+           <div class="our-cooperation-container" id="our-cooperation">
+            <p class="title">Our <strong>Cooperation</strong></p>
+            <div class="our-cooperation-content">
+                <div class="our-cooperation-content-item">
+                    <img src="images/about/cooperation/cooperation-1.png" class="cooperation-img" alt="">
+                </div>
+                <div class="our-cooperation-content-item">
+                    <img src="images/about/cooperation/cooperation-2.png" class="cooperation-img" alt="">
+                </div>
+                <div class="our-cooperation-content-item">
+                    <img src="images/about/cooperation/cooperation-3.png" class="cooperation-img" alt="">
+                </div>
+                <div class="our-cooperation-content-item">
+                    <img src="images/about/cooperation/cooperation-4.png" class="cooperation-img" alt="">
+                </div>
+                <div class="our-cooperation-content-item">
+                    <img src="images/about/cooperation/cooperation-5.png" class="cooperation-img" alt="">
+                </div>
+                <div class="our-cooperation-content-item">
+                    <img src="images/about/cooperation/cooperation-6.png" class="cooperation-img" alt="">
+                </div>
+                <div class="our-cooperation-content-item">
+                    <img src="images/about/cooperation/cooperation-7.png" class="cooperation-img" alt="">
+                </div>
+                <div class="our-cooperation-content-item">
+                    <img src="images/about/cooperation/cooperation-8.png" class="cooperation-img" alt="">
+                </div>
+                <div class="our-cooperation-content-item">
+                    <img src="images/about/cooperation/cooperation-9.png" class="cooperation-img" alt="">
+                </div>
+                <div class="our-cooperation-content-item">
+                    <img src="images/about/cooperation/cooperation-10.png" class="cooperation-img" alt="">
+                </div>
+                <div class="our-cooperation-content-item">
+                    <img src="images/about/cooperation/cooperation-11.png" class="cooperation-img" alt="">
+                </div>
+                <div class="our-cooperation-content-item">
+                    <img src="images/about/cooperation/cooperation-12.png" class="cooperation-img" alt="">
+                </div>
+                <div class="our-cooperation-content-item">
+                    <img src="images/about/cooperation/cooperation-13.png" class="cooperation-img" alt="">
+                </div>
+                <div class="our-cooperation-content-item">
+                    <img src="images/about/cooperation/cooperation-14.png" class="cooperation-img" alt="">
+                </div>
+                <div class="our-cooperation-content-item">
+                    <img src="images/about/cooperation/cooperation-15.png" class="cooperation-img" alt="">
+                </div>
+                <div class="our-cooperation-content-item">
+                    <img src="images/about/cooperation/cooperation-16.png" class="cooperation-img" alt="">
+                </div>
+            </div>
+           </div>
+        </div>
+    </div>
+    <footer>
+        <div class="footer-primary ">
+            <div  class="footer-container primary-grid">
+                
+                <ul>
+                    <li class="footer-primary-header">We Serve</li>
+                    <li>
+                        <a href="services.html">Design</a>
+                    </li>
+                    <li>
+                        <a href="services.html">Installation</a>
+                    </li>
+                    <li>
+                        <a href="services.html">Service</a>
+                    </li>
+                    <li>
+                        <a href="services.html">Fabrication</a>
+                    </li>
+                    <li>
+                        <a href="services.html">After Sales</a>
+                    </li>
+                </ul>
+                <ul>
+                    <li class="footer-primary-header">About MCQ</li>
+                    <li>
+                        <a href="about.html#who-we-are">Who we are</a>
+                    </li>
+                    <li>
+                        <a href="about.html#our-mission">Our Mission</a>
+                    </li>
+                    <li>
+                        <a href="about.html#our-vission">Our Vission</a>
+                    </li>
+                    <li> 
+                        <a href="about.html#our-structure">Our Structure</a>
+                    </li>
+                    <li>
+                        <a href="about.html#our-cooperation">Our Cooperation</a>
+                    </li>
+                </ul>
+                <div></div>
+                <ul class="social-media-container">
+                    <li class="social-media-item-square fb-icon">
+                        <a href="https://www.facebook.com/profile.php?id=100082829184741" target="_blank">
+                            <i class="social-media-icon">
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 512" height="18px"><path d="M279.14 288l14.22-92.66h-88.91v-60.13c0-25.35 12.42-50.06 52.24-50.06h40.42V6.26S260.43 0 225.36 0c-73.22 0-121.08 44.38-121.08 124.72v70.62H22.89V288h81.39v224h100.17V288z"></path></svg>
+                            </i>
+                        </a>
+                    </li>
+                    <!-- <li class="social-media-item twitter-icon">
+                        <a href="#">
+                            <i class="social-media-icon">
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" height="18px"><path d="M459.37 151.716c.325 4.548.325 9.097.325 13.645 0 138.72-105.583 298.558-298.558 298.558-59.452 0-114.68-17.219-161.137-47.106 8.447.974 16.568 1.299 25.34 1.299 49.055 0 94.213-16.568 130.274-44.832-46.132-.975-84.792-31.188-98.112-72.772 6.498.974 12.995 1.624 19.818 1.624 9.421 0 18.843-1.3 27.614-3.573-48.081-9.747-84.143-51.98-84.143-102.985v-1.299c13.969 7.797 30.214 12.67 47.431 13.319-28.264-18.843-46.781-51.005-46.781-87.391 0-19.492 5.197-37.36 14.294-52.954 51.655 63.675 129.3 105.258 216.365 109.807-1.624-7.797-2.599-15.918-2.599-24.04 0-57.828 46.782-104.934 104.934-104.934 30.213 0 57.502 12.67 76.67 33.137 23.715-4.548 46.456-13.32 66.599-25.34-7.798 24.366-24.366 44.833-46.132 57.827 21.117-2.273 41.584-8.122 60.426-16.243-14.292 20.791-32.161 39.308-52.628 54.253z"/></svg>
+                            </i>
+                        </a>
+                    </li> -->
+                    <li class="social-media-item-square linkedin-icon">
+                        <a href="https://www.linkedin.com/company/mcq-industrial-refrigeration-inc/" target="_blank">
+                            <i class="social-media-icon">
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512" height="18px"><path d="M100.28 448H7.4V148.9h92.88zM53.79 108.1C24.09 108.1 0 83.5 0 53.8a53.79 53.79 0 0 1 107.58 0c0 29.7-24.1 54.3-53.79 54.3zM447.9 448h-92.68V302.4c0-34.7-.7-79.2-48.29-79.2-48.29 0-55.69 37.7-55.69 76.7V448h-92.78V148.9h89.08v40.8h1.3c12.4-23.5 42.69-48.3 87.88-48.3 94 0 111.28 61.9 111.28 142.3V448z"></path></svg>
+                            </i>
+                        </a>
+                    </li>
+                </ul>
+            </div>
+           
+        </div>
+        <div class="footer-secondary">
+            <div  class="footer-container secondary-cont">
+               
+                <ul>
+                    <li>
+                       &copy; <span  class="jsYear"></span>
+                    </li>
+                </ul>
+            </div>
+          
+        </div>
+    </footer>
+    <script src="scripts/main.js"></script>
+    <script src="scripts/about.js"></script>
+    <script>
+        document.querySelector(".jsYear").textContent = new Date().getFullYear();
+    </script>
+</body>
+</html>

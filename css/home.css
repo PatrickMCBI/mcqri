@@ -1,0 +1,235 @@
+
+.home-content-2 {
+    width: 100%;
+    margin-left: auto;
+    margin-right: auto;
+}
+.home-services-container {
+    margin-top: 50px;
+}
+.home-services-container .title {
+    margin: 0;
+    margin-bottom: 15px;
+    font-size: 30px;
+}
+.services-offered-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr 1fr;
+    grid-gap: 20px;
+    overflow: hidden;
+}
+.services-offered-item {
+    height: 200px;
+    position: relative;
+    overflow: hidden;
+    border-radius: 10px;
+}
+.services-offered-item h2 {
+    position: absolute;
+    bottom: 0;
+    transition: all .5s ease;
+    margin: 0;
+    padding: 15px 0;
+    width: 100%;
+    background: #00000052;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #FFF;
+    font-weight: 500;
+}
+.services-offered-item img {
+    width: 100%;
+    height: 100%;
+}
+.services-offered-item:hover h2 {
+    bottom: -300px;
+    background: transparent;
+}
+.our-affiliation-container {
+    margin-top:50px;
+    padding-bottom:50px;
+}
+.our-affiliation-container .title {
+    font-size: 30px;
+    margin:0;
+}
+.affiliation-content {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    grid-column-gap: 20px;
+}
+.affiliation-content img {
+    width: 150px;
+    /* height: 100%; */
+}
+
+.home-slider-container {
+    width: 100%;
+    /* height: calc(100vh - 100px); */
+    height: 600px;
+    position: relative;
+    overflow: hidden;
+}
+.slide {
+    width: 100%;
+    position: absolute;
+    transition: all 0.5s;
+    border-radius: 15px;
+}
+  
+.slide img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+.slider-btn {
+    position: absolute;
+    width: 40px;
+    height: 40px;
+    padding: 10px;
+    border: none;
+    border-radius: 50%;
+    z-index: 10px;
+    cursor: pointer;
+    background-color: #fff;
+    font-size: 18px;
+  }
+  
+.slider-btn:active {
+    transform: scale(1.1);
+}
+
+.slider-btn-prev {
+    top: 45%;
+    left: 2%;
+}
+
+.slider-btn-next {
+    top: 45%;
+    right: 2%;
+}
+.slider-text-container {
+    height: auto;
+    width:500px;
+    position: absolute;
+    top: 8%;
+    left: 20%;
+    padding: 20px;
+    background: #000000ba;
+    color: #FFF;
+    border-radius: 5px;
+}
+.read-more-btn {
+    background: #213778;
+    padding: 13px;
+    cursor: pointer;
+    text-decoration: none;
+    color: #FFF;
+    border-radius: 5px;
+}
+.slider-text-h1 {
+    margin: 0;
+}
+.slider-text-p {
+    line-height: 23px;
+}
+
+.fadeInDown {
+    animation: fadeInDown 1s;
+}
+.fadeInUp {
+    animation: fadeInUp 1s;
+}
+
+@keyframes fadeInDown {
+    0% {
+       opacity: 0;
+       transform: translateY(-20px);
+    }
+    100% {
+       opacity: 1;
+       transform: translateY(0);
+    }
+ } 
+
+
+ @keyframes fadeInUp {
+    from {
+        transform: translate3d(0,40px,0)
+    }
+
+    to {
+        transform: translate3d(0,0,0);
+        opacity: 1
+    }
+}
+
+@-webkit-keyframes fadeInUp {
+    from {
+        transform: translate3d(0,40px,0)
+    }
+
+    to {
+        transform: translate3d(0,0,0);
+        opacity: 1
+    }
+}
+
+
+/* mobile devices */
+@media screen and (min-width: 320px) and (max-width: 480px) {
+    .services-offered-container {
+        grid-template-columns: 1fr;
+        grid-row-gap: 15px;
+    }
+    .affiliation-content {
+        grid-template-columns: 1fr;
+        grid-row-gap: 15px;
+    }
+    .affiliation-content img {
+        display: block;
+        margin-left: auto;
+        margin-right: auto;
+    }
+    .home-slider-container {
+        height: 300px;
+    }
+    .home-services-container {
+        margin-top: 15px;
+    }
+    .slider-text-container {
+        width: 250px;
+        font-size: 12px;
+        top: 10px;
+        left: 10px;
+        height: calc(100% - 25px);
+        padding: 10px;
+        overflow: hidden;
+        display: -webkit-box;
+        -webkit-line-clamp: 8;
+        -webkit-box-orient: vertical;
+    }
+    .our-affiliation-container {
+        margin-top: 15px;
+    }
+    
+}
+
+/* ipads / tablets */
+@media screen and (min-width: 481px) and (max-width: 768px) {
+    
+}
+
+/* small screens and laptops */
+@media screen and (min-width: 769px) and (max-width: 1024px) {
+
+} 
+
+/*Extra large devices, TV */
+@media (min-width: 1200px) {
+    .home-content-2 {
+        max-width: 1140px;
+    }
+}

@@ -1,0 +1,121 @@
+.contact-container {
+    height: calc(100vh - 100px);
+    width: 100%;
+    margin-left: auto;
+    margin-right: auto;
+    padding-top:30px;
+}
+.contact-container h1 {
+    margin:0;
+    margin-bottom: 20px;
+}
+.contact-content-1 {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-column-gap: 20px;
+}
+.contact-form-title {
+    margin:0;
+    margin-bottom: 15px;
+    font-size:21px;
+}
+.form-group {
+    margin-bottom: 15px;
+}
+
+.form-group input,
+.form-group textarea {
+    padding: 8px;
+    width: 100%;
+    border: 1px solid rgba(0,0,0,.09);
+    font-size: 16px;
+    font-family: 'Raleway';
+}
+.form-group label {
+    margin-bottom: 8px;
+    display: block;
+}
+.form-group-col-2 {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-column-gap: 15px;
+}
+.form-group input:focus,
+.form-group textarea:focus {
+    outline: none;
+    border-color: #d5d5d5;
+}
+.send-btn {
+    width: 100%;
+    font-size:17px;
+    padding:10px;
+    font-family: 'Raleway';
+    font-weight: 600;
+    background: #213778;
+    color:#FFF;
+    border:none;
+    cursor: pointer;
+}
+.contact-address-title {
+    margin: 0;
+    margin-bottom: 15px;
+    font-size:21px;
+}
+
+.address-content-item {
+    display: grid;
+    grid-template-columns: 30px 1fr;
+    margin-bottom: 15px;
+}
+.address-content-item span {
+    font-size: 15px;
+}
+
+.mapouter{
+    position:relative;
+    text-align:right;
+    height:450px;
+    width:560px;
+}
+.gmap_canvas {
+    overflow:hidden;
+    background:none!important;
+    height:450px;
+    width:560px;
+}
+
+/* mobile devices */
+@media screen and (min-width: 320px) and (max-width: 480px) {
+    .contact-container {
+        padding-top: 0;
+        height: 100%;
+    }
+    .contact-content-1 {
+        grid-template-columns: 1fr;
+    }
+    .mapouter,
+    .gmap_canvas,
+    .mapouter iframe {
+        width: 100%;
+    }
+    .map-location-container {
+        margin-bottom: 20px;
+    }
+}
+
+/* ipads / tablets */
+@media screen and (min-width: 481px) and (max-width: 768px) {
+    
+}
+
+/* small screens and laptops */
+@media screen and (min-width: 769px) and (max-width: 1024px) {
+
+}
+
+/*Extra large devices (large desktops, 1200px and up)*/
+@media (min-width: 1200px) {
+    .contact-container {
+        max-width: 1140px;
+    }
+}
